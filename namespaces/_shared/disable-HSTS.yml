@@ -7,6 +7,7 @@ data:
   hsts-max-age: "0"
   hsts-preload: "false"
   ssl-protocols: "TLSv1.3"
+  use-http2: "false" # nginx2root CVE
 kind: ConfigMap
 metadata:
   namespace: ingress

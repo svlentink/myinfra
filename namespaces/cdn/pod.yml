@@ -14,6 +14,8 @@ spec:
       labels:
         app: cdn
     spec:
+      #hostNetwork: true
+      #dnsPolicy: ClusterFirstWithHostNet
 #     restartPolicy: Never
       containers:
       - name: cdn

@@ -25,6 +25,8 @@ spec:
             name: cdn
             port:
               number: 80
+  - host: huil.bid
+    http: *http_rules
   - host: cdn.lent.ink
     http: *http_rules
   - host: blog.lent.ink
@@ -45,6 +47,7 @@ spec:
     http: *http_rules
   tls:
   - hosts:
+    - huil.bid
     - lent.ink
     - cdn.lent.ink
     - blog.lent.ink
